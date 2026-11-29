@@ -52,8 +52,8 @@ assets/automated_dashboardd2.png)
 
 ```text
 automated-invoice-reconciliation/
-├── .pbix/      # Power bi dashboard
-├── .xlsm/      # Excel workbook, Power Query steps, Pivot Tables , VBA macros
-├── .docx/       # word report
-├── assets/     # dashboard images
+├──Power BI dashboard /      # Power bi dashboard (.pbix)
+├── Excel workbook /      # Excel workbook, Power Query steps, Pivot Tables , VBA macros(.xlsm)
+├── word report/       # word report(.docx)
+├── assets/     # dashboard images (.png)
 └── README.md   # Project documentation
