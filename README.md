@@ -46,10 +46,8 @@ Out of **50,000** raw invoice records ingested, **10,000** open records without 
 ## Dashboard Preview
 
 
-![Automated Invoice Processing and Data Reconciliation Tracker](
-assets/automated_dashboard1.png)
-![Automated Invoice Processing and Data Reconciliation Tracker](
-assets/automated_dashboard2.png)
+![Automated Invoice Processing and Data Reconciliation Tracker](assets/automated_dashboard1.png)
+![Automated Invoice Processing and Data Reconciliation Tracker](assets/automated_dashboard2.png)
 
 
 ## Repository Structure
